@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.2.1](https://github.com/verana-labs/verana-frontend/compare/v0.2.0...v0.2.1) (2026-01-25)
+
+
+### Bug Fixes
+
+* Add config to generate ingress in chart into deployment ([#185](https://github.com/verana-labs/verana-frontend/issues/185)) ([16203a6](https://github.com/verana-labs/verana-frontend/commit/16203a6e5a21da09a384ff83ddaf068410b642d0))
+* align service port with app port ([#186](https://github.com/verana-labs/verana-frontend/issues/186)) ([8cba548](https://github.com/verana-labs/verana-frontend/commit/8cba548a909302f9f00d6b6739ae047385bf503d))
+* resolve ETXTBSY error and pod memory pressure ([#191](https://github.com/verana-labs/verana-frontend/issues/191)) ([686d16c](https://github.com/verana-labs/verana-frontend/commit/686d16c8b71acc846072ad01d7d4ba033d26f0ba))
+* testing readme ([#183](https://github.com/verana-labs/verana-frontend/issues/183)) ([c6c7253](https://github.com/verana-labs/verana-frontend/commit/c6c7253142c57b534ed0c8d65a7c111bf2491180))
+* Update endpoint charts testnet ([#187](https://github.com/verana-labs/verana-frontend/issues/187)) ([242b279](https://github.com/verana-labs/verana-frontend/commit/242b279bc9670640063f4731379099f9b61812c7))
+
 ## [0.2.0](https://github.com/verana-labs/verana-frontend/compare/v0.1.1...v0.2.0) (2026-01-22)
 
 
